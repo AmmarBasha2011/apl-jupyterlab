@@ -1,0 +1,18 @@
+{
+  "name": "jupyterlab",
+  "version": "1.0.0",
+  "title": "مكتبة jupyterlab للغة APL",
+  "description": "جوبيتر لاب. كلمات عربية للغة APL تلف حزمة jupyterlab.",
+  "entry": "jupyterlab_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupyterlab"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupyterlab"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupyterlab"
+}
